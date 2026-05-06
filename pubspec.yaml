@@ -1,0 +1,79 @@
+name: all_tool1_app
+description: "A professional All-in-One Tools application with Clean Architecture."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # --- Architecture & State Management ---
+  flutter_bloc: ^8.1.0        # BLoC pattern ke liye
+  get_it: ^7.6.0              # Dependency Injection (sl) ke liye
+  equatable: ^2.0.5           # States comparison ke liye
+
+  # --- UI & Responsiveness ---
+  qr_flutter: ^4.1.0
+  path_provider: ^2.1.2
+  share_plus: ^7.2.2
+  gal: ^2.1.3
+  flutter_screenutil: ^5.9.0  # Har mobile size par design fit karne ke liye
+  google_fonts: ^6.2.1        # Premium fonts (Figma style)
+  flutter_svg: ^2.0.10        # Custom icons ke liye
+  lottie: ^3.1.0              # Animated icons/splash ke liye
+  flutter_staggered_grid_view: ^0.7.0 # Notes ke Masonry layout ke liye
+
+  # --- Feature Specific: Calculator & Math ---
+  math_expressions: ^2.5.0    # Scientific calculations solve karne ke liye
+  syncfusion_flutter_gauges: ^25.1.0 # BMI progress aur needle ke liye
+
+  # --- Feature Specific: Hardware & Sensors ---
+  mobile_scanner: ^5.0.0      # QR Scanner functionality
+  image_picker: ^1.0.0        # Gallery se QR scan ya Note image ke liye
+     # Compass sensor reading
+  torch_light: ^1.0.0         # Flashlight toggle control
+  permission_handler: ^11.3.0 # Camera aur Sensor permissions handle karne ke liye
+
+  # --- Feature Specific: Data & Networking ---
+  http: ^1.2.0                # Currency converter API calls ke liye
+  sqflite: ^2.3.0             # Notes ko local save karne ke liye (Database)
+  path: ^1.9.0                # Database path management
+  intl: ^0.19.0               # Date aur Currency formatting ke liye
+  url_launcher: ^6.2.0        # Scanned QR links open karne ke liye
+  shared_preferences: ^2.5.5
+  flutter_compass: ^0.8.1
+  uuid: ^4.5.3
+  hive_flutter: ^1.1.0
+  hive: ^2.2.3
+  dartz: ^0.10.1
+  sensors_plus: ^7.0.0
+  google_mobile_ads: ^8.0.0
+  camera: ^0.12.0+1
+  screenshot: ^3.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  build_runner: ^2.4.8
+  hive_generator: ^2.0.1
+
+flutter:
+  uses-material-design: true
+
+  # Assets section (In folders ko create karke yahan enable karein)
+
+
+
+  # Fonts section (Agar custom fonts use karne hain)
+  # fonts:
+  #   - family: Montserrat
+  #     fonts:
+  #       - asset: assets/fonts/Montserrat-Regular.ttf
+  #       - asset: assets/fonts/Montserrat-Bold.ttf
+  #         weight: 700
